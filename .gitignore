@@ -1,0 +1,11 @@
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Java build files
+bin/
+*.class
+
+# Logs
+*.log
